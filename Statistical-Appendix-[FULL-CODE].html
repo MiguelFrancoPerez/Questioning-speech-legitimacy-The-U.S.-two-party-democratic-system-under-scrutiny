@@ -1525,7 +1525,7 @@ sigma_pc&lt;-sqrt(pc*(1-pc))*sqrt((1/n1)+(1/n2))
 p_value=2*pnorm(q=abs(p1-p2),mean=0,sd=sigma_pc, lower.tail = FALSE)
 
 if(p_value&gt;=0.05){cat(&quot;Non-significant difference&quot;)}else{cat(&quot;Significant difference&quot;)}
-cat(&quot;\n p-value:&quot;,round(p_value,4)) 
+cat(&quot;\n p-value:&quot;,ifelse(round(p_value,4)==0,&quot;&lt;0.0001&quot;,round(p_value,4))) 
 
 if(p_value&lt;0.01){cat(&quot; ***&quot;)}else if(p_value&lt;0.025){cat(&quot; **&quot;)}else if(p_value&lt;0.05){cat(&quot; *&quot;)}
 
@@ -2017,7 +2017,7 @@ sub=&quot;Completely Acceptable&quot;
 ##  95% CI for (p1-p2): [ -26.12 ,  -12.02 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 <pre class="r"><code>test.diff.prop(
@@ -2042,7 +2042,7 @@ sub=&quot;Acceptance&quot;
 ##  95% CI for (p1-p2): [ -20.37 ,  -8.74 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 <pre class="r"><code>test.diff.prop(
@@ -2097,7 +2097,7 @@ sub=&quot;Completely Unacceptable&quot;
 ##  95% CI for (p1-p2): [ 21.21 ,  35.19 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 <pre class="r"><code>test.diff.prop(
@@ -2147,7 +2147,7 @@ sub=&quot;Mid&quot;
 ##  95% CI for (p1-p2): [ -16.21 ,  -6.63 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 <pre class="r"><code>test.diff.prop(
@@ -2222,7 +2222,7 @@ sub=&quot;Acceptance&quot;
 ##  95% CI for (p1-p2): [ -15.95 ,  -5.91 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 <pre class="r"><code>test.diff.prop(
@@ -2247,7 +2247,7 @@ sub=&quot;Tolerance&quot;
 ##  95% CI for (p1-p2): [ -28.61 ,  -16.09 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 </div>
@@ -2587,7 +2587,7 @@ sub=&quot;Completeley Acceptable&quot;
 ##  95% CI for (p1-p2): [ 10.7 ,  24.73 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 <pre class="r"><code>test.diff.prop(
@@ -2679,7 +2679,7 @@ sub=&quot;Completely Unacceptable&quot;
 ##  95% CI for (p1-p2): [ 14.29 ,  28.22 ]
 ## 
 ## Significant difference
-##  p-value: 0 ***
+##  p-value: &lt;0.0001 ***
 ## 
 ##  0 *** 0.01 ** 0.025 * 0.05</code></pre>
 <pre class="r"><code>test.diff.prop(
